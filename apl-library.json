@@ -1,0 +1,20 @@
+{
+  "name": "airflow_common",
+  "package": "airflow-common",
+  "version": "1.0.0",
+  "title": "مكتبة airflow_common للغة APL",
+  "description": "مكتبة airflow_common للغة APL. كلمات عربية للغة APL تلف حزمة airflow_common.",
+  "entry": "airflow_common_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "airflow-common"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "airflow_common"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-airflow_common"
+}
