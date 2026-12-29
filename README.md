@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة airflow_common للغة APL
 
 مكتبة airflow_common للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `airflow_common`.
